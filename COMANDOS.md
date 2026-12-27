@@ -7,7 +7,7 @@ Você não precisa entender o código. São 2 passos: subir o projeto pro GitHub
 Cole isto no Claude Code (ele roda na pasta do projeto). Cria o repositório e sobe tudo:
 
 ```bash
-cd "OUTPUTS/diario-do-bebe-app"
+cd "OUTPUTS/apps/diario-do-bebe/android"
 git init -b main
 git add .
 git commit -m "App nativo: notificacao fixa + login (v1)"
@@ -19,7 +19,7 @@ Assim que subir, o GitHub já começa a montar o arquivo do app sozinho.
 **Se o repositório já existe** (você já subiu antes), é só mandar as mudanças:
 
 ```bash
-cd "OUTPUTS/diario-do-bebe-app"
+cd "OUTPUTS/apps/diario-do-bebe/android"
 git add .
 git commit -m "v1.8.0: aba Notas com calendário"
 git push

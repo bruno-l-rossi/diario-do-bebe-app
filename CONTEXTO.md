@@ -4,7 +4,7 @@ Leia isto (e o README + DESIGN.md) antes de mexer no projeto. Atualizado na v1.8
 
 ## O que é
 
-App Android nativo (Flutter + serviço Kotlin) pra registrar a rotina de um bebê num toque. Irmão do app web (PWA na pasta `OUTPUTS/diario-do-bebe`); mesmo backend Supabase, mesma conta, mesmos dados. O diferencial do nativo é a notificação fixa com botões que gravam pela tela de bloqueio.
+App Android nativo (Flutter + serviço Kotlin) pra registrar a rotina de um bebê num toque. Irmão do app web (PWA na pasta `OUTPUTS/apps/diario-do-bebe/web`); mesmo backend Supabase, mesma conta, mesmos dados. O diferencial do nativo é a notificação fixa com botões que gravam pela tela de bloqueio.
 
 ## Estado atual (v1.8.0+9)
 
@@ -52,5 +52,5 @@ Ver COMANDOS.md. Resumo: commit + push (Actions gera APK de teste) e tag `vX.Y.Z
 
 ## Pastas irmãs
 
-- `OUTPUTS/diario-do-bebe`: o app web/PWA (repo próprio, tem CONTEXTO.md dele).
+- `OUTPUTS/apps/diario-do-bebe/web`: o app web/PWA (repo próprio, tem CONTEXTO.md dele).
 - `DESIGN-meta.md`: análise do design system da Meta que serviu de referência visual. Não é o design do app; o do app é DESIGN.md.
